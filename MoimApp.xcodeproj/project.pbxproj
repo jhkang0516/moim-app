@@ -1,0 +1,606 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A10001 /* MoimApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10001 /* MoimApp.swift */; };
+		A10002 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10002 /* ContentView.swift */; };
+		A10003 /* Colors.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10003 /* Colors.swift */; };
+		A10004 /* Typography.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10004 /* Typography.swift */; };
+		A10005 /* Components.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10005 /* Components.swift */; };
+		A10006 /* APIClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10006 /* APIClient.swift */; };
+		A10007 /* KeychainManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10007 /* KeychainManager.swift */; };
+		A10008 /* AuthModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10008 /* AuthModels.swift */; };
+		A10009 /* MeetupModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10009 /* MeetupModels.swift */; };
+		A10010 /* SocialModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10010 /* SocialModels.swift */; };
+		A10011 /* ChatModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10011 /* ChatModels.swift */; };
+		A10012 /* ReviewModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10012 /* ReviewModels.swift */; };
+		A10013 /* AuthViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10013 /* AuthViewModel.swift */; };
+		A10014 /* HomeViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10014 /* HomeViewModel.swift */; };
+		A10015 /* MeetupDetailViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10015 /* MeetupDetailViewModel.swift */; };
+		A10016 /* CreateMeetupViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10016 /* CreateMeetupViewModel.swift */; };
+		A10017 /* MyMeetupsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10017 /* MyMeetupsViewModel.swift */; };
+		A10018 /* SocialViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10018 /* SocialViewModel.swift */; };
+		A10019 /* ChatViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10019 /* ChatViewModel.swift */; };
+		A10020 /* ReviewViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10020 /* ReviewViewModel.swift */; };
+		A10021 /* LoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10021 /* LoginView.swift */; };
+		A10022 /* SMSVerifyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10022 /* SMSVerifyView.swift */; };
+		A10023 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10023 /* HomeView.swift */; };
+		A10024 /* MeetupCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10024 /* MeetupCardView.swift */; };
+		A10025 /* MeetupDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10025 /* MeetupDetailView.swift */; };
+		A10026 /* CreateMeetupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10026 /* CreateMeetupView.swift */; };
+		A10027 /* MyMeetupsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10027 /* MyMeetupsView.swift */; };
+		A10028 /* SocialView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10028 /* SocialView.swift */; };
+		A10029 /* ChatView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10029 /* ChatView.swift */; };
+		A10030 /* ReviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10030 /* ReviewView.swift */; };
+		A10031 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B10031 /* Assets.xcassets */; };
+		D81110592F47195F001F3562 /* KakaoSDKAuth in Frameworks */ = {isa = PBXBuildFile; productRef = D81110582F47195F001F3562 /* KakaoSDKAuth */; };
+		D811105B2F47195F001F3562 /* KakaoSDKCommon in Frameworks */ = {isa = PBXBuildFile; productRef = D811105A2F47195F001F3562 /* KakaoSDKCommon */; };
+		D811105D2F47195F001F3562 /* KakaoSDKUser in Frameworks */ = {isa = PBXBuildFile; productRef = D811105C2F47195F001F3562 /* KakaoSDKUser */; };
+
+ADE8212E25544AABB549C47A /* ProfileSetupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5BD28562DCD94946B2352F2D /* ProfileSetupView.swift */; };
+05B7F844E058478FA060E174 /* ProfileSetupViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA2D6033386F47E2B7E1E7C5 /* ProfileSetupViewModel.swift */; };
+
+6B08AC645E71470EBF35A571 /* ProfileEditView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C10F63EBCA634A458F6613F7 /* ProfileEditView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		B10001 /* MoimApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoimApp.swift; sourceTree = "<group>"; };
+		B10002 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		B10003 /* Colors.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Colors.swift; sourceTree = "<group>"; };
+		B10004 /* Typography.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Typography.swift; sourceTree = "<group>"; };
+		B10005 /* Components.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Components.swift; sourceTree = "<group>"; };
+		B10006 /* APIClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIClient.swift; sourceTree = "<group>"; };
+		B10007 /* KeychainManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainManager.swift; sourceTree = "<group>"; };
+		B10008 /* AuthModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthModels.swift; sourceTree = "<group>"; };
+		B10009 /* MeetupModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MeetupModels.swift; sourceTree = "<group>"; };
+		B10010 /* SocialModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SocialModels.swift; sourceTree = "<group>"; };
+		B10011 /* ChatModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatModels.swift; sourceTree = "<group>"; };
+		B10012 /* ReviewModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReviewModels.swift; sourceTree = "<group>"; };
+		B10013 /* AuthViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthViewModel.swift; sourceTree = "<group>"; };
+		B10014 /* HomeViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeViewModel.swift; sourceTree = "<group>"; };
+		B10015 /* MeetupDetailViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MeetupDetailViewModel.swift; sourceTree = "<group>"; };
+		B10016 /* CreateMeetupViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CreateMeetupViewModel.swift; sourceTree = "<group>"; };
+		B10017 /* MyMeetupsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyMeetupsViewModel.swift; sourceTree = "<group>"; };
+		B10018 /* SocialViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SocialViewModel.swift; sourceTree = "<group>"; };
+		B10019 /* ChatViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatViewModel.swift; sourceTree = "<group>"; };
+		B10020 /* ReviewViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReviewViewModel.swift; sourceTree = "<group>"; };
+		B10021 /* LoginView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginView.swift; sourceTree = "<group>"; };
+		B10022 /* SMSVerifyView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SMSVerifyView.swift; sourceTree = "<group>"; };
+		B10023 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		B10024 /* MeetupCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MeetupCardView.swift; sourceTree = "<group>"; };
+		B10025 /* MeetupDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MeetupDetailView.swift; sourceTree = "<group>"; };
+		B10026 /* CreateMeetupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CreateMeetupView.swift; sourceTree = "<group>"; };
+		B10027 /* MyMeetupsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyMeetupsView.swift; sourceTree = "<group>"; };
+		B10028 /* SocialView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SocialView.swift; sourceTree = "<group>"; };
+		B10029 /* ChatView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatView.swift; sourceTree = "<group>"; };
+		B10030 /* ReviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReviewView.swift; sourceTree = "<group>"; };
+		B10031 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		B10032 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		C10001 /* MoimApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MoimApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+
+5BD28562DCD94946B2352F2D /* ProfileSetupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/Auth/ProfileSetupView.swift; sourceTree = "<group>"; };
+CA2D6033386F47E2B7E1E7C5 /* ProfileSetupViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewModels/ProfileSetupViewModel.swift; sourceTree = "<group>"; };
+
+C10F63EBCA634A458F6613F7 /* ProfileEditView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/Main/ProfileEditView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		D10001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D811105B2F47195F001F3562 /* KakaoSDKCommon in Frameworks */,
+				D81110592F47195F001F3562 /* KakaoSDKAuth in Frameworks */,
+				D811105D2F47195F001F3562 /* KakaoSDKUser in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		E10001 = {
+			isa = PBXGroup;
+			children = (
+				E10002 /* MoimApp */,
+				E10020 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		E10002 /* MoimApp */ = {
+			isa = PBXGroup;
+			children = (
+				C10F63EBCA634A458F6613F7 /* ProfileEditView.swift */,
+				5BD28562DCD94946B2352F2D /* ProfileSetupView.swift */,
+				CA2D6033386F47E2B7E1E7C5 /* ProfileSetupViewModel.swift */,
+				B10001 /* MoimApp.swift */,
+				B10002 /* ContentView.swift */,
+				B10032 /* Info.plist */,
+				B10031 /* Assets.xcassets */,
+				E10003 /* Design */,
+				E10004 /* Network */,
+				E10005 /* Models */,
+				E10006 /* ViewModels */,
+				E10007 /* Views */,
+			);
+			path = MoimApp;
+			sourceTree = "<group>";
+		};
+		E10003 /* Design */ = {
+			isa = PBXGroup;
+			children = (
+				B10003 /* Colors.swift */,
+				B10004 /* Typography.swift */,
+				B10005 /* Components.swift */,
+			);
+			path = Design;
+			sourceTree = "<group>";
+		};
+		E10004 /* Network */ = {
+			isa = PBXGroup;
+			children = (
+				B10006 /* APIClient.swift */,
+				B10007 /* KeychainManager.swift */,
+			);
+			path = Network;
+			sourceTree = "<group>";
+		};
+		E10005 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				B10008 /* AuthModels.swift */,
+				B10009 /* MeetupModels.swift */,
+				B10010 /* SocialModels.swift */,
+				B10011 /* ChatModels.swift */,
+				B10012 /* ReviewModels.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		E10006 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				B10013 /* AuthViewModel.swift */,
+				B10014 /* HomeViewModel.swift */,
+				B10015 /* MeetupDetailViewModel.swift */,
+				B10016 /* CreateMeetupViewModel.swift */,
+				B10017 /* MyMeetupsViewModel.swift */,
+				B10018 /* SocialViewModel.swift */,
+				B10019 /* ChatViewModel.swift */,
+				B10020 /* ReviewViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		E10007 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				E10008 /* Auth */,
+				E10009 /* Home */,
+				E10010 /* Meetup */,
+				E10011 /* MyMeetups */,
+				E10012 /* Social */,
+				E10013 /* Chat */,
+				E10014 /* Review */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		E10008 /* Auth */ = {
+			isa = PBXGroup;
+			children = (
+				B10021 /* LoginView.swift */,
+				B10022 /* SMSVerifyView.swift */,
+			);
+			path = Auth;
+			sourceTree = "<group>";
+		};
+		E10009 /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				B10023 /* HomeView.swift */,
+				B10024 /* MeetupCardView.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		E10010 /* Meetup */ = {
+			isa = PBXGroup;
+			children = (
+				B10025 /* MeetupDetailView.swift */,
+				B10026 /* CreateMeetupView.swift */,
+			);
+			path = Meetup;
+			sourceTree = "<group>";
+		};
+		E10011 /* MyMeetups */ = {
+			isa = PBXGroup;
+			children = (
+				B10027 /* MyMeetupsView.swift */,
+			);
+			path = MyMeetups;
+			sourceTree = "<group>";
+		};
+		E10012 /* Social */ = {
+			isa = PBXGroup;
+			children = (
+				B10028 /* SocialView.swift */,
+			);
+			path = Social;
+			sourceTree = "<group>";
+		};
+		E10013 /* Chat */ = {
+			isa = PBXGroup;
+			children = (
+				B10029 /* ChatView.swift */,
+			);
+			path = Chat;
+			sourceTree = "<group>";
+		};
+		E10014 /* Review */ = {
+			isa = PBXGroup;
+			children = (
+				B10030 /* ReviewView.swift */,
+			);
+			path = Review;
+			sourceTree = "<group>";
+		};
+		E10020 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				C10001 /* MoimApp.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		F10001 /* MoimApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = G10003 /* Build configuration list for PBXNativeTarget "MoimApp" */;
+			buildPhases = (
+				F10002 /* Sources */,
+				D10001 /* Frameworks */,
+				F10003 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MoimApp;
+			productName = MoimApp;
+			productReference = C10001 /* MoimApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		P10001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1520;
+				LastUpgradeCheck = 1520;
+				TargetAttributes = {
+					F10001 = {
+						CreatedOnToolsVersion = 15.2;
+					};
+				};
+			};
+			buildConfigurationList = G10001 /* Build configuration list for PBXProject "MoimApp" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = ko;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				ko,
+				Base,
+			);
+			mainGroup = E10001;
+			packageReferences = (
+				D81110572F47195F001F3562 /* XCRemoteSwiftPackageReference "kakao-ios-sdk" */,
+			);
+			productRefGroup = E10020 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				F10001 /* MoimApp */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		F10003 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10031 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		F10002 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6B08AC645E71470EBF35A571 /* ProfileEditView.swift in Sources */,
+				ADE8212E25544AABB549C47A /* ProfileSetupView.swift in Sources */,
+				05B7F844E058478FA060E174 /* ProfileSetupViewModel.swift in Sources */,
+				A10001 /* MoimApp.swift in Sources */,
+				A10002 /* ContentView.swift in Sources */,
+				A10003 /* Colors.swift in Sources */,
+				A10004 /* Typography.swift in Sources */,
+				A10005 /* Components.swift in Sources */,
+				A10006 /* APIClient.swift in Sources */,
+				A10007 /* KeychainManager.swift in Sources */,
+				A10008 /* AuthModels.swift in Sources */,
+				A10009 /* MeetupModels.swift in Sources */,
+				A10010 /* SocialModels.swift in Sources */,
+				A10011 /* ChatModels.swift in Sources */,
+				A10012 /* ReviewModels.swift in Sources */,
+				A10013 /* AuthViewModel.swift in Sources */,
+				A10014 /* HomeViewModel.swift in Sources */,
+				A10015 /* MeetupDetailViewModel.swift in Sources */,
+				A10016 /* CreateMeetupViewModel.swift in Sources */,
+				A10017 /* MyMeetupsViewModel.swift in Sources */,
+				A10018 /* SocialViewModel.swift in Sources */,
+				A10019 /* ChatViewModel.swift in Sources */,
+				A10020 /* ReviewViewModel.swift in Sources */,
+				A10021 /* LoginView.swift in Sources */,
+				A10022 /* SMSVerifyView.swift in Sources */,
+				A10023 /* HomeView.swift in Sources */,
+				A10024 /* MeetupCardView.swift in Sources */,
+				A10025 /* MeetupDetailView.swift in Sources */,
+				A10026 /* CreateMeetupView.swift in Sources */,
+				A10027 /* MyMeetupsView.swift in Sources */,
+				A10028 /* SocialView.swift in Sources */,
+				A10029 /* ChatView.swift in Sources */,
+				A10030 /* ReviewView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		H10001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		H10002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		H10003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = MoimApp/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "모임";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.moim.MoimApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		H10004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = MoimApp/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "모임";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.moim.MoimApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		G10001 /* Build configuration list for PBXProject "MoimApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				H10001 /* Debug */,
+				H10002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		G10003 /* Build configuration list for PBXNativeTarget "MoimApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				H10003 /* Debug */,
+				H10004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		D81110572F47195F001F3562 /* XCRemoteSwiftPackageReference "kakao-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/kakao/kakao-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.27.2;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		D81110582F47195F001F3562 /* KakaoSDKAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D81110572F47195F001F3562 /* XCRemoteSwiftPackageReference "kakao-ios-sdk" */;
+			productName = KakaoSDKAuth;
+		};
+		D811105A2F47195F001F3562 /* KakaoSDKCommon */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D81110572F47195F001F3562 /* XCRemoteSwiftPackageReference "kakao-ios-sdk" */;
+			productName = KakaoSDKCommon;
+		};
+		D811105C2F47195F001F3562 /* KakaoSDKUser */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D81110572F47195F001F3562 /* XCRemoteSwiftPackageReference "kakao-ios-sdk" */;
+			productName = KakaoSDKUser;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = P10001 /* Project object */;
+}

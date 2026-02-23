@@ -1,0 +1,35 @@
+spring:
+  datasource:
+    url: jdbc:h2:mem:moimdb;MODE=PostgreSQL;DB_CLOSE_DELAY=-1;DB_CLOSE_ON_EXIT=FALSE
+    driver-class-name: org.h2.Driver
+    username: sa
+    password:
+  jpa:
+    hibernate:
+      ddl-auto: update
+    open-in-view: false
+    properties:
+      hibernate:
+        format_sql: true
+  h2:
+    console:
+      enabled: true
+
+  servlet:
+    multipart:
+      max-file-size: 15MB
+      max-request-size: 15MB
+
+server:
+  shutdown: graceful
+
+app:
+  jwt:
+    secret: 0123456789012345678901234567890123456789012345678901234567890123
+    access-token-expiry-seconds: 86400
+  sms:
+    code-expiry-seconds: 180
+    debug-return-code: false
+    api-key: "YOUR_COOLSMS_API_KEY_HERE"
+    api-secret: "YOUR_COOLSMS_API_SECRET_HERE"
+    from-number: "YOUR_CALLER_ID_NUMBER_HERE"
